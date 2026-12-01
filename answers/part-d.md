@@ -12,4 +12,4 @@ Om du byggde på referenslösningen: vad hade du behövt ändra i din egen desig
 
 ## Svårast och tid
 
-(Vad var svårast i uppgiften, och vad gjorde du för att komma vidare? Ungefär hur många timmar lade du på varje del (A, B, C och D)?)
+(Vad var svårast i uppgiften, och vad gjorde du för att komma vidare? Ungefär hur många timmar lade du på varje del (A, B, C och D, och D1 för sig om du gjorde den)?)
